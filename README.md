@@ -1,4 +1,4 @@
-# Warehouse Management System (WMS)
+# Warehouse Management System (API)
 
 A Spring Boot REST API for managing warehouse inventory. Built with industry-standard practices to ensure scalability and maintainability.
 
